@@ -1,3 +1,7 @@
+
+
+
+
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
@@ -176,6 +180,22 @@ body.blog-view .hero-photo h1{margin:0}
 .org-chart .leader-portrait{display:block;width:88px;height:108px;object-fit:cover;object-position:center 20%;border-radius:8px;margin:0 auto 10px;background:white}
 #leadership .org-directors .org-level{grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr))}
 .hero-photo .hero-image{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 54%}
+
+:root{--navy:#172942;--blue:#305579;--red:#983743;--text:#233448;--muted:#526075;--line:#e3dfd8;--light:#f4f0e9}
+body{background:#fcfaf6}
+.main-nav,.mega-menu,footer{background:var(--navy)}
+.brand-showcase{background:#f4f0e9;color:var(--navy);padding:clamp(36px,6vw,74px) 0}
+.brand-showcase>.wrap{display:block}
+.brand-showcase h2{margin-bottom:24px}
+.showcase-tiles{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:auto;gap:14px}
+.showcase-tile{grid-area:auto;display:grid;grid-template-rows:1fr auto;justify-items:center;align-items:center;text-align:center;min-height:186px;padding:16px 9px;background:white;color:var(--navy);border:1px solid var(--line);border-bottom:3px solid var(--tile);box-shadow:0 4px 14px #1729420a}
+.showcase-tile:hover{border-color:var(--tile);box-shadow:0 6px 20px #1729421c}
+.showcase-tile strong{font:700 clamp(.9rem,2vw,1.18rem)/1.2 system-ui,sans-serif;letter-spacing:0}
+.showcase-tile .tile-logo{margin:0;padding:5px}
+.showcase-tile .tile-logo .rail-mark{width:clamp(68px,10vw,105px)}
+.company-story{background:#fcfaf6}
+.post-copy,.career-card-grid article,#career-form{background:#fffefa}
+@media(max-width:700px){.showcase-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.showcase-tile{min-height:150px}}
 </style>
 <body data-template="classic">
 
@@ -201,12 +221,12 @@ body.blog-view .hero-photo h1{margin:0}
 </div>
 
 <section class="brand-showcase" id="brands" aria-labelledby="showcase-heading"><div class="wrap">
-<div class="showcase-logos" role="group" aria-label="Restaurant brand shortcuts"><a href="#brand-3" aria-label="Show Pizza Hut in Our Brands"><span class="rail-mark" aria-hidden="true" style="--ratio:381/324;--sheet-width:440.4199%;--sheet-left:-10.2362%;--sheet-top:-51.2346%"></span></a><a href="#brand-2" aria-label="Show Taco Bell in Our Brands"><span class="rail-mark" aria-hidden="true" style="--ratio:309/335;--sheet-width:543.0421%;--sheet-left:-155.9871%;--sheet-top:-49.8507%"></span></a><a href="#brand-1" aria-label="Show KFC in Our Brands"><span class="rail-mark" aria-hidden="true" style="--ratio:329/334;--sheet-width:510.0304%;--sheet-left:-266.8693%;--sheet-top:-50.5988%"></span></a><a href="#brand-4" aria-label="Show Smalls Sliders in Our Brands"><span class="rail-mark" aria-hidden="true" style="--ratio:292/218;--sheet-width:574.6575%;--sheet-left:-444.8630%;--sheet-top:-76.1468%"></span></a></div>
-<h2 id="showcase-heading">Our Restaurant Brands</h2><div class="showcase-tiles"><a class="showcase-tile tile-1" id="brand-1" href="https://www.kfc.com/" target="_blank" rel="noopener"><span class="tile-logo" aria-hidden="true"><span class="rail-mark" style="--ratio:329/334;--sheet-width:510.0304%;--sheet-left:-266.8693%;--sheet-top:-50.5988%"></span></span><strong>KFC</strong></a><a class="showcase-tile tile-3" id="brand-3" href="https://www.pizzahut.com/" target="_blank" rel="noopener"><span class="tile-logo" aria-hidden="true"><span class="rail-mark" style="--ratio:381/324;--sheet-width:440.4199%;--sheet-left:-10.2362%;--sheet-top:-51.2346%"></span></span><strong>Pizza Hut</strong></a><a class="showcase-tile tile-2" id="brand-2" href="https://www.tacobell.com/" target="_blank" rel="noopener"><span class="tile-logo" aria-hidden="true"><span class="rail-mark" style="--ratio:309/335;--sheet-width:543.0421%;--sheet-left:-155.9871%;--sheet-top:-49.8507%"></span></span><strong>Taco Bell</strong></a><a class="showcase-tile tile-4" id="brand-4" href="https://smallssliders.com/" target="_blank" rel="noopener"><span class="tile-logo" aria-hidden="true"><span class="rail-mark" style="--ratio:292/218;--sheet-width:574.6575%;--sheet-left:-444.8630%;--sheet-top:-76.1468%"></span></span><strong>Smalls Sliders</strong></a></div>
+
+<h2 id="showcase-heading">Our Brands</h2><div class="showcase-tiles"><a class="showcase-tile tile-1" id="brand-1" href="https://www.kfc.com/" target="_blank" rel="noopener"><span class="tile-logo" aria-hidden="true"><span class="rail-mark" style="--ratio:329/334;--sheet-width:510.0304%;--sheet-left:-266.8693%;--sheet-top:-50.5988%"></span></span><strong>KFC</strong></a><a class="showcase-tile tile-3" id="brand-3" href="https://www.pizzahut.com/" target="_blank" rel="noopener"><span class="tile-logo" aria-hidden="true"><span class="rail-mark" style="--ratio:381/324;--sheet-width:440.4199%;--sheet-left:-10.2362%;--sheet-top:-51.2346%"></span></span><strong>Pizza Hut</strong></a><a class="showcase-tile tile-2" id="brand-2" href="https://www.tacobell.com/" target="_blank" rel="noopener"><span class="tile-logo" aria-hidden="true"><span class="rail-mark" style="--ratio:309/335;--sheet-width:543.0421%;--sheet-left:-155.9871%;--sheet-top:-49.8507%"></span></span><strong>Taco Bell</strong></a><a class="showcase-tile tile-4" id="brand-4" href="https://smallssliders.com/" target="_blank" rel="noopener"><span class="tile-logo" aria-hidden="true"><span class="rail-mark" style="--ratio:292/218;--sheet-width:574.6575%;--sheet-left:-444.8630%;--sheet-top:-76.1468%"></span></span><strong>Smalls Sliders</strong></a></div>
 </div></section>
 <section id="team" class="company-story">
 <div class="wrap">
-<div><h2>Behind the brands</h2><p>Pak Foods LLC operates KFC, Taco Bell, Pizza Hut, and Smalls Sliders restaurants across Texas, Arizona, Nevada, and Colorado.</p><a class="story-link" href="#leadership">Meet our leaders</a></div>
+<div><h2>Behind the brands</h2><p>We operate four restaurant brands across Texas, Arizona, Nevada, and Colorado.</p><a class="story-link" href="#leadership">Meet our leaders</a></div>
 
 </div></section><section class="wrap" id="leadership" aria-labelledby="leaders-heading">
 <h2 id="leaders-heading">Meet Our Leaders</h2>
@@ -241,18 +261,18 @@ body.blog-view .hero-photo h1{margin:0}
 <section id="latest" class="wrap latest-preview"><div><h2>Latest from Pak Foods</h2><p>Restaurant openings, team celebrations, and community updates.</p></div><div class="latest-actions"><a class="story-link" href="#blog">Explore Events</a><a class="outreach-link" href="#careers">Explore Careers</a></div></section>
 <section class="wrap" id="careers" aria-labelledby="careers-heading">
 <header class="career-hero"><h2 id="careers-heading">Careers at Pak Foods</h2>
-<p>From your first restaurant job to your next leadership role, explore opportunities with Pak Foods LLC across Texas, Arizona, Nevada, and Colorado.</p>
+<p>Find your next role in our restaurants or at our Spring, Texas office.</p>
 <div class="career-actions"><a class="story-link" href="#apply-careers">Apply Now</a><a class="outreach-link" href="#career-roles">See Roles</a><a href="https://jobs.kfc.com/" target="_blank" rel="noopener">Browse KFC jobs</a></div></header>
 <div class="career-subsection"><h3>Why Work at Pak Foods</h3><div class="career-card-grid">
-<article><h4>Room to Grow</h4><p>Build experience on the crew and explore paths into restaurant leadership.</p></article>
-<article><h4>Hands-on Training</h4><p>Learn on the job with support from experienced restaurant managers.</p></article>
-<article><h4>Flexible Schedules</h4><p>Ask about full-time and part-time shifts at your preferred location.</p></article>
-<article><h4>A Team That Has Your Back</h4><p>Work with people who care about food, service, and each other.</p></article>
+<article><h4>Room to Grow</h4><p>Grow from crew to leadership.</p></article>
+<article><h4>Hands-on Training</h4><p>Learn alongside experienced managers.</p></article>
+<article><h4>Flexible Schedules</h4><p>Ask about full-time and part-time shifts.</p></article>
+<article><h4>A Team That Has Your Back</h4><p>Join a team that supports you.</p></article>
 </div></div>
-<div class="career-subsection" id="career-roles"><h3>Roles We Hire For</h3><div class="career-card-grid"><article><h4>Team Member</h4><p>Prepare food, serve guests, and keep the restaurant running smoothly.</p></article><article><h4>Shift Manager</h4><p>Lead the crew during your shift and keep service running smoothly.</p></article><article><h4>Assistant &amp; General Manager</h4><p>Develop your team and manage day-to-day restaurant operations.</p></article><article><h4>Office &amp; Support</h4><p>Support restaurant operations from our Spring, Texas office in accounting, payroll, HR, or IT.</p></article></div></div>
+<div class="career-subsection" id="career-roles"><h3>Roles We Hire For</h3><div class="career-card-grid"><article><h4>Team Member</h4><p>Prepare food and serve guests.</p></article><article><h4>Shift Manager</h4><p>Lead the crew and oversee service.</p></article><article><h4>Assistant &amp; General Manager</h4><p>Develop your team and run the restaurant.</p></article><article><h4>Office &amp; Support</h4><p>Explore accounting, payroll, HR, and IT roles.</p></article></div></div>
 <div class="career-subsection career-application" id="apply-careers">
-<div><h3>Ready to Apply?</h3><p>Tell us which role interests you and where you’d like to work. You can attach a résumé before sending your email.</p>
-<ol><li>Send your details.</li><li>Our team reviews your application for openings near you.</li><li>We’ll contact you to schedule an interview if there’s a match.</li></ol>
+<div><h3>Ready to Apply?</h3><p>Choose a role and location. A résumé is optional.</p>
+
 <p><a href="mailto:Paksocial@myyumbrands.com">Apply by email</a></p>
 <a href="#contact" id="career-contact">Ask about careers</a></div>
 <form id="career-form"><h3>Application Form</h3>
@@ -266,7 +286,7 @@ body.blog-view .hero-photo h1{margin:0}
 <label>Earliest Start Date <input name="Earliest Start Date" type="date"></label>
 <label>Experience <textarea name="Experience" rows="4"></textarea></label>
 <button type="submit" class="story-link">Open Application Email</button>
-<p>This opens your email app with a draft. Attach your résumé there if you have one, then send it.</p>
+<p>Opens an email draft you can review and send.</p>
 </form></div>
 </section>
 <section class="wrap" id="contact"><h2>Contact Us</h2>
